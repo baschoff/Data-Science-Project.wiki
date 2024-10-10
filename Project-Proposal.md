@@ -40,7 +40,7 @@ Datasets:
 
 Details:  
 
-&nbsp;&nbsp;&nbsp;&nbsp; Check if we need to clean the primary datasets we're using: the Zillow, Real Estate, and Inflation datasets.
+&nbsp;&nbsp;&nbsp;&nbsp; Check if we need to clean the kaggle datasets we're using
 
 &nbsp;&nbsp;&nbsp;&nbsp; Create a new database containing Zillow augmented with the information in Real Estate to fill in missing value and compare existing values. 
 
