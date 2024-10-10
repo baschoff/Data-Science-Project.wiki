@@ -3,7 +3,7 @@ Project Name: Housing Costs in Texas
  
 Team Info: 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Brandon Aschoff, **<font color="red">Your Email Here</font>**
+&nbsp;&nbsp;&nbsp;&nbsp;Brandon Aschoff, <font color="red">Your Email Here</font>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Louis Jensen, ljensen1@angelo.edu
 
