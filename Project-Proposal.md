@@ -7,6 +7,7 @@ Team Info:
 
 &nbsp;&nbsp;&nbsp;&nbsp;Louis Jensen, ljensen1@angelo.edu
 
+&nbsp;&nbsp;&nbsp;&nbsp;Seth Eoff, seoff1@angelo.edu
 
 Description: 
 
