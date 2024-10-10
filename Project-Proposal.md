@@ -3,7 +3,7 @@ Project Name: Housing Costs in Texas
  
 Team Info: 
 
-&nbsp;&nbsp;&nbsp;&nbsp;Brandon Aschoff, **Your Email Here**
+&nbsp;&nbsp;&nbsp;&nbsp;Brandon Aschoff, **<font color="red">Your Email Here**</font>
 
 &nbsp;&nbsp;&nbsp;&nbsp;Louis Jensen, ljensen1@angelo.edu
 
@@ -14,7 +14,7 @@ Description:
 
 &nbsp;&nbsp;&nbsp;&nbsp; Secondary Goals: Alongside inflation, compare cost increase of houses to the increase in cost of raw materials. Determine if raw materials are a major contributor to housing cost increase.
 
-Datasets: **These still need additional information added from the dataset's source will add during Data class today**
+Datasets: <font color="red">**These still need additional information added from the dataset's source will add during Data class today**</font>
 
 &nbsp;&nbsp;&nbsp;&nbsp; Zillow Home Value Index: 
 
@@ -48,7 +48,7 @@ Details:
 
 &nbsp;&nbsp;&nbsp;&nbsp; Finalize the visualization and data we plan to present/keep.
 
-&nbsp;&nbsp;&nbsp; If time allows or our ending results are small, we move on to Raw Material Cost datasets. 
+&nbsp;&nbsp; If time allows or our ending results are small, we move on to Raw Material Cost datasets. 
 
 &nbsp;&nbsp;&nbsp;&nbsp; Clean Wood Prices and Commodity Prices datasets. 
 
@@ -65,6 +65,6 @@ Details:
 
 References: 
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Link to different acquired datasets here.** 
+&nbsp;&nbsp;&nbsp;&nbsp; <font color="red">**Link to different acquired datasets here.**</font> 
 
-&nbsp;&nbsp;&nbsp;&nbsp; **Update with any other references used during the process.** 
+&nbsp;&nbsp;&nbsp;&nbsp; <font color="red">**Update with any other references used during the process.**</font> 
