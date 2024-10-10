@@ -9,9 +9,9 @@ Team Info:
 
 Description: 
 
-&nbsp;&nbsp;&nbsp&nbsp; Primary Goal: Gather data on the prices of different house sales and estimated values of houses in Texas over the last two decades. Compare the overall cost increase of houses in Texas overall to several cities in Texas. Then compare these values to Inflation values for the associated year. 
+&nbsp;&nbsp;&nbsp;&nbsp; Primary Goal: Gather data on the prices of different house sales and estimated values of houses in Texas over the last two decades. Compare the overall cost increase of houses in Texas overall to several cities in Texas. Then compare these values to Inflation values for the associated year. 
 
-&nbsp;&nbsp;&nbsp&nbsp; Secondary Goals: Alongside inflation, compare cost increase of houses to the increase in cost of raw materials. Determine if raw materials are a major contributor to housing cost increase.
+&nbsp;&nbsp;&nbsp;&nbsp; Secondary Goals: Alongside inflation, compare cost increase of houses to the increase in cost of raw materials. Determine if raw materials are a major contributor to housing cost increase.
 
 Datasets: **These still need additional information added from the dataset's source will add during Data class today**
 
