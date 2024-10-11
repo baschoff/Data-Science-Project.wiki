@@ -64,6 +64,4 @@ Details:
 &nbsp;&nbsp;&nbsp;&nbsp; Finalize dataset results and present. 
 
 
-References: 
-
-&nbsp;&nbsp;&nbsp;&nbsp; **Update with any other references used during the process.** 
+References:  
